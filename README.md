@@ -75,7 +75,7 @@ A playable build is provided separately.
 
 A playable **Windows build** of the game is available on itch.io:
 
-👉 https://itch.io/metalars1/simulation-for
+https://metalars1.itch.io/simulation-for
 
 ---
 
